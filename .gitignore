@@ -1,0 +1,13 @@
+config.json
+__pycache__/
+*.pyc
+# generated work never goes into the repository
+*.blend
+*.blend1
+*.glb
+*.fbx
+*.npz
+/work/
+# example result pictures are added on purpose under docs/images/
+*.png
+!docs/images/*.png

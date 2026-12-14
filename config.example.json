@@ -1,0 +1,10 @@
+{
+  "_": "Copy this file to config.json (git-ignored) and change the paths to where the tools are on your PC. Forward slashes work on Windows.",
+  "blender": "D:/tools/blender-5.3.1-windows-x64/blender.exe",
+  "comfyui_dir": "D:/tools/ComfyUI_windows_portable",
+  "comfyui_python": "D:/tools/ComfyUI_windows_portable/python_embeded/python.exe",
+  "comfyui_url": "http://127.0.0.1:8188",
+  "triposg_dir": "D:/tools/TripoSG",
+  "python": "python",
+  "work_dir": "D:/creatures"
+}
